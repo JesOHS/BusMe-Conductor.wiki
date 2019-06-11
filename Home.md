@@ -1,0 +1,3 @@
+Desarrollado para mejorar la experiencia del usuario del transporte público en Guadalajara. Proveía información al usuario sobre: posición GPS de la unidad, cantidad de pasajeros, asientos disponibles, destino del camión, tiempo estimado de llegada a un punto, dibujaba la ruta en un mapa y mostraba todos los camiones de esa ruta.
+
+Usa PostgreSQL como base de datos, y la aplicación fue desarrollada para Android, con una aproximación al Modelo Vista Controlador, y un modelo de ramas en Github. Para obtener la información del camión, este usaba sensores conectados a un Arduino, el cual enviaba la información a un celular a través de Bluetooth.
